@@ -9,59 +9,38 @@ taxonomies:
   tag: tags
 menu:
   main:
-    - name: About
-      url: about/
-      weight: 1
-    - name: Experience
-      url: experience/
-      weight: 2
-    - name: Research
-      url: research/
-      weight: 3
-    - name: Publications
-      url: publications/
-      weight: 4
-    - name: Service
-      url: service/
-      weight: 5
-    - name: Contact
-      url: contact/
-      weight: 6
+    - {name: About, url: about/, weight: 1}
+    - {name: Experience, url: experience/, weight: 2}
+    - {name: Research, url: research/, weight: 3}
+    - {name: Publications, url: publications/, weight: 4}
+    - {name: Service, url: service/, weight: 5}
+    - {name: Contact, url: contact/, weight: 6}
 params:
   description: "Michail A. Makridis — Research Programme Agent at the European Research Council Executive Agency."
   author: "Michail A. Makridis"
-  DateFormat: "January 2006"
   defaultTheme: dark
   disableThemeToggle: false
   ShowShareButtons: false
   ShowReadingTime: false
-  disableSpecial1stPost: true
-  ShowCodeCopyButtons: true
   MainSections: [publications]
   profileMode:
     enabled: true
     title: "Michail A. Makridis"
     subtitle: "Research Programme Agent, PE6 – Computer Science and Informatics\nEuropean Research Council Executive Agency (ERCEA)"
+    imageUrl: /michailmakridis.com/makridis.jpeg
+    imageWidth: 170
+    imageHeight: 170
     buttons:
-      - name: Biography
-        url: about/
-      - name: Research
-        url: research/
-      - name: Publications
-        url: publications/
-      - name: CV
-        url: cv/
+      - {name: Biography, url: about/}
+      - {name: Research, url: research/}
+      - {name: Publications, url: publications/}
+      - {name: CV, url: cv/}
   socialIcons:
-    - name: Email
-      url: mailto:makridism@gmail.com
-    - name: Google Scholar
-      url: https://scholar.google.gr/citations?hl=en&user=WwgppIMAAAAJ
-    - name: LinkedIn
-      url: https://www.linkedin.com/in/makridis/
-    - name: GitHub
-      url: https://github.com/MichalisMak
-    - name: ORCID
-      url: https://orcid.org/0000-0001-7462-4674
+    - {name: Email, url: mailto:makridism@gmail.com}
+    - {name: Google Scholar, url: https://scholar.google.gr/citations?hl=en&user=WwgppIMAAAAJ}
+    - {name: LinkedIn, url: https://www.linkedin.com/in/makridis/}
+    - {name: GitHub, url: https://github.com/MichalisMak}
+    - {name: ORCID, url: https://orcid.org/0000-0001-7462-4674}
 markup:
   goldmark:
     renderer:
