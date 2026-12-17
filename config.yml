@@ -26,14 +26,18 @@ params:
   profileMode:
     enabled: true
     title: "Michail A. Makridis"
-    subtitle: "Research Programme Agent, PE6 – Computer Science and Informatics\nEuropean Research Council Executive Agency (ERCEA)"
+    subtitle: "Research Programme Agent, PE6 – Computer Science and Informatics
+European Research Council Executive Agency (ERCEA)"
     imageUrl: /michailmakridis.com/makridis.jpeg
     imageWidth: 170
     imageHeight: 170
     buttons:
       - {name: Biography, url: about/}
+      - {name: Experience, url: experience/}
       - {name: Research, url: research/}
       - {name: Publications, url: publications/}
+      - {name: Editorial & Service, url: service/}
+      - {name: Contact, url: contact/}
       - {name: CV, url: cv/}
   socialIcons:
     - {name: Email, url: mailto:makridism@gmail.com}
