@@ -6,7 +6,7 @@ Static academic profile built with Hugo and the minimalist Pascal Michaillat aca
 
 - Repository: https://github.com/MichalisMak/michailmakridis.com
 - Development branch: `site/michail-profile`
-- Planned Pages preview: https://michalismak.github.io/michailmakridis.com/
+- Pages preview: https://michalismak.github.io/michailmakridis.com/
 
 The custom domain and DNS are intentionally not configured. Google Sites remains live. Review the staging site before merging to `main` or changing domain settings.
 
@@ -16,7 +16,7 @@ The custom domain and DNS are intentionally not configured. Google Sites remains
 2. Edit Markdown files in `content/`: `about.md`, `experience.md`, `research.md`, `publications.md`, `service.md`, `contact.md` and `cv.md`.
 3. Edit `config.yml` for the title, navigation, links, theme and portrait path.
 4. Replace `static/Michail_Makridis_CV.pdf` when the CV changes (keep the same filename for its link). Replace `static/makridis.jpeg` for a new portrait.
-5. Click **Commit changes**. A push to `main` triggers the Hugo Pages workflow. Check the Actions tab if a build fails.
+5. Click **Commit changes**. To refresh the staging preview, open **Actions → Deploy Hugo site to Pages → Run workflow**, select `site/michail-profile`, then click **Run workflow**. After review and merge, pushes to `main` deploy automatically. Check the Actions tab if a build fails.
 
 ## Local editing (optional)
 
