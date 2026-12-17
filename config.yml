@@ -1,123 +1,72 @@
-baseURL: "https://pascalmichaillat.org/hugo-website/" 
-title: Moritz-Maria von Igelfeld
+baseURL: "https://michalismak.github.io/michailmakridis.com/"
+title: "Michail A. Makridis"
 theme: PaperMod
-
 enableInlineShortcodes: true
 enableRobotsTXT: true
 pagination:
   pagerSize: 20
-
 taxonomies:
-    tag: tags
-
+  tag: tags
 menu:
-    main:
-        - name: Books
-          url: books/
-          weight: 5 
-        - name: Papers
-          url: papers/
-          weight: 2
-        - name: Courses
-          url: courses/
-          weight: 3
-        - name: Data
-          url: data/
-          weight: 4 
-        - name: Blog
-          url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-          weight: 6
-
+  main:
+    - name: About
+      url: about/
+      weight: 1
+    - name: Experience
+      url: experience/
+      weight: 2
+    - name: Research
+      url: research/
+      weight: 3
+    - name: Publications
+      url: publications/
+      weight: 4
+    - name: Service
+      url: service/
+      weight: 5
+    - name: Contact
+      url: contact/
+      weight: 6
 params:
-    description: "This website hosts Moritz-Maria von Igelfeld's research papers, books, course materials, data, curriculum vitae, and contact information."
-    author: Moritz-Maria von Igelfeld
-    # googleAnalyticsID: G-XXXXX
-    DateFormat: January 2006
-    defaultTheme: light
-    hideFooter: false
-    disableThemeToggle: true
-    ShowShareButtons: false
-    ShowReadingTime: false
-    disableSpecial1stPost: true
-    disableAnchoredHeadings: true
-    ShowPostNavLinks: false
-    ShowBreadCrumbs: false
-    ShowCodeCopyButtons: true
-    ShowAllPagesInArchive: false
-    MainSections: [books, courses, papers, data]
-    ShowToc: false
-    disableScrollToTop: true
-    TocOpen: true
-    ShowWordCount: false
-    UseHugoToc: true
-    comments: false
-    math: true
-    profileMode:
-          enabled: true
-          title: Professor Dr von Igelfeld
-          subtitle: "I am a Professor in the Institute of Romance Philology at the University of Regensburg, Germany. My research focuses on Portuguese irregular verbs. I was a doctoral student of Professor Dr Dieter Vogelsang in Munich, and later a second assistant of Professor Walter Schoeffler-Henschell at the University of Wiesbaden."
-          imageUrl: picture.jpeg
-          imageWidth: 160
-          imageHeight: 160
-          buttons:
-            - name: Papers
-              url: papers/
-            - name: Data
-              url: data/
-            - name: Books
-              url: books/
-            - name: Courses
-              url: courses/
-            - name: Tags
-              url: tags/
-            - name: Archive
-              url: archive/
-            - name: Blog
-              url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-
-    socialIcons:
-        - name: CV
-          url: cv.pdf
-        - name: Email
-          url: mailto:user@gmail.com
-        - name: Zoom
-          url: https://www.zoom.us/my/user
-        - name: Location
-          url: location/
-        - name: Office Hours
-          url: officehours/
-        - name: Google Scholar
-          url: https://scholar.google.com/citations?user=user
-        - name: GitHub
-          url: https://github.com/user
-        - name: YouTube
-          url: https://www.youtube.com/@user
-        - name: Substack
-          url: https://user.substack.com
-        - name: Twitter
-          url: https://x.com/user
-        - name: Bluesky
-          url: https://bsky.app/profile/user.bsky.social
-
-    assets:
-        disableScrollBarStyle: true
-    cover:
-        hiddenInList: false
-        hiddenInSingle: true
-    label:
-      text: Moritz-Maria von Igelfeld
-      icon: favicon.ico
-      iconHeight: 18
-
+  description: "Michail A. Makridis — Research Programme Agent at the European Research Council Executive Agency."
+  author: "Michail A. Makridis"
+  DateFormat: "January 2006"
+  defaultTheme: dark
+  disableThemeToggle: false
+  ShowShareButtons: false
+  ShowReadingTime: false
+  disableSpecial1stPost: true
+  ShowCodeCopyButtons: true
+  MainSections: [publications]
+  profileMode:
+    enabled: true
+    title: "Michail A. Makridis"
+    subtitle: "Research Programme Agent, PE6 – Computer Science and Informatics\nEuropean Research Council Executive Agency (ERCEA)"
+    buttons:
+      - name: Biography
+        url: about/
+      - name: Research
+        url: research/
+      - name: Publications
+        url: publications/
+      - name: CV
+        url: cv/
+  socialIcons:
+    - name: Email
+      url: mailto:makridism@gmail.com
+    - name: Google Scholar
+      url: https://scholar.google.gr/citations?hl=en&user=WwgppIMAAAAJ
+    - name: LinkedIn
+      url: https://www.linkedin.com/in/makridis/
+    - name: GitHub
+      url: https://github.com/MichalisMak
+    - name: ORCID
+      url: https://orcid.org/0000-0001-7462-4674
 markup:
-    goldmark:
-        renderer:
-            unsafe: true
-    highlight:
-        guessSyntax: true
-        noClasses: false
-        style: xcode 
-    tableOfContents:
-        endLevel: 2
-        ordered: false
-        startLevel: 2
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    guessSyntax: true
+    noClasses: false
+    style: github-dark
