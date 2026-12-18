@@ -4,7 +4,18 @@ title: "Selected publications"
 
 A selection of recent work. For the complete and current publication record, see [Google Scholar](https://scholar.google.gr/citations?hl=en&user=WwgppIMAAAAJ).
 
+“title” (2027), *journal*. [DOI]()
+
+- “Antifragile perimeter control: Thriving on disruptions through reinforcement learning” (2027), *Reliability Engineering & System Safety*. [DOI](https://doi.org/10.1016/j.ress.2026.113194)
+- “ARA: Agentic Reproducibility Assessment For Scalable Support Of Scientific Peer-Review” (2026), *NeurIPS (oral)*. [Link](https://openreview.net/forum?id=uGdKI5LCjo)
+- “When Fairness Backfires: A Chronoceptive Design Approach to Intelligent Transportation Systems” (2026), *Smart Cities*. [DOI](https://doi.org/10.3390/smartcities9070115)
 - “MoGERNN” (2025), *Transportation Research Part C*. [DOI](https://doi.org/10.1016/j.trc.2025.105080)
+- “OpenACC dataset” (2021), *Transportation Research Part C*. [DOI](https://doi.org/10.1016/j.trc.2021.103047)
+- "Requiem on the positive effects of commercial adaptive cruise control" (2021), *Transportation Research Part C*. [DOI](https://doi.org/10.1016/j.trc.2021.103305)
+- "Response Time and Time Headway of Adaptive Cruise Control systems" (2020), *IEEE Transactions on Intelligent Transportation Systems*. [DOI](https://doi.org/10.1109/TITS.2019.2948646)
+- "Fuzzy Surrogate Safety Metrics for real-time assessment of rear-end collision risk" (2020), *Accident Analysis & Prevention*. [DOI](https://doi.org/10.1016/j.aap.2020.105794)
+- "The effect of electrified mobility on traffic flow" (2019), *Transportation Research Part D*. [DOI](https://doi.org/10.1016/j.trd.2018.11.018)
+- "MFC free-flow model: Introducing vehicle dynamics in microsimulation" (2019), *Transportation Research Record*. [DOI](https://doi.org/10.1177/0361198119838515)
 - “Variable time gap strategy for adaptive cruise control” (2025), *Transportation Research Part C*. [DOI](https://doi.org/10.1016/j.trc.2025.105074)
 - “Driver acceleration style” (2025), *Transportation Research Procedia*. [DOI](https://doi.org/10.1016/j.trpro.2024.12.093)
 - “Bicycle traffic flow simulation” (2024), *Simulation Modelling Practice and Theory*. [DOI](https://doi.org/10.1016/j.simpat.2024.102986)
