@@ -1,0 +1,4 @@
+.post-title { color: #55565a; }
+.dark .post-title { color: #b8b8ba; }
+.post-content h2 { display: flex; align-items: baseline; gap: 0.55em; }
+.post-content h2::before { content: ""; display: inline-block; flex: 0 0 0.42em; width: 0.42em; height: 0.42em; border-radius: 50%; background: #e05252; transform: translateY(-0.08em); }
