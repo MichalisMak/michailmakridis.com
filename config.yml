@@ -27,6 +27,8 @@ params:
   ShowShareButtons: false
   ShowReadingTime: false
   MainSections: [publications]
+  assets:
+    favicon: "favicon.svg"
   profileMode:
     enabled: true
     title: "Michail A. Makridis"
