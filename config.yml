@@ -19,6 +19,7 @@ menu:
     - {name: Service, url: service/, weight: 5}
     - {name: Contact, url: contact/, weight: 6}
 params:
+  googleAnalyticsID: "G-SFE6JLYEDD"
   description: "Michail A. Makridis — Research Programme Agent at the European Research Council Executive Agency."
   author: "Michail A. Makridis"
   defaultTheme: dark
