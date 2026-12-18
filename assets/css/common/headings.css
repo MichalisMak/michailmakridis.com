@@ -1,4 +1,4 @@
-.post-header h1, h1.post-title, .post-title { color: #55565a !important; }
-.dark .post-header h1, .dark h1.post-title, .dark .post-title { color: #b8b8ba !important; }
+.page-header h1, .post-header h1, h1.post-title, .post-title { color: #55565a !important; }
+.dark .page-header h1, .dark .post-header h1, .dark h1.post-title, .dark .post-title { color: #b8b8ba !important; }
 .post-content h2 { display: flex; align-items: baseline; gap: 0.55em; }
 .post-content h2::before { content: ""; display: inline-block; flex: 0 0 0.75em; width: 0.75em; height: 0.75em; border-radius: 50%; background: #e05252; transform: translateY(-0.02em); }
