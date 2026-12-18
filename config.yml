@@ -1,5 +1,7 @@
 baseURL: "https://michailmakridis.com/"
-googleAnalytics: "G-SFE6JLYEDD"
+services:
+  googleAnalytics:
+    ID: G-SFE6JLYEDD
 title: "Michail A. Makridis"
 theme: PaperMod
 enableInlineShortcodes: true
