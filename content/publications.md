@@ -7,7 +7,9 @@ A selection of recent work. For the complete and current publication record, see
 “title” (2027), *journal*. [DOI]()
 
 - “Antifragile perimeter control: Thriving on disruptions through reinforcement learning” (2027), *Reliability Engineering & System Safety*. [DOI](https://doi.org/10.1016/j.ress.2026.113194)
+- “BikeZ-ETH” (2027), *Scientific Data*. [DOI](https://doi.org/10.1038/s41597-026-07247-7)
 - “ARA: Agentic Reproducibility Assessment For Scalable Support Of Scientific Peer-Review” (2026), *NeurIPS (oral)*. [Link](https://openreview.net/forum?id=uGdKI5LCjo)
+- “The fragile nature of road transportation networks” (2026), *Transportation Research Part B: Methodological*. [DOI](https://doi.org/10.1016/j.trb.2025.103386)
 - “When Fairness Backfires: A Chronoceptive Design Approach to Intelligent Transportation Systems” (2026), *Smart Cities*. [DOI](https://doi.org/10.3390/smartcities9070115)
 - “MoGERNN” (2025), *Transportation Research Part C*. [DOI](https://doi.org/10.1016/j.trc.2025.105080)
 - “OpenACC dataset” (2021), *Transportation Research Part C*. [DOI](https://doi.org/10.1016/j.trc.2021.103047)
