@@ -12,4 +12,3 @@ title: "Experience"
 - **LICIT, Université Gustave Eiffel / ENTPE** — Visiting Researcher, October–December 2018.
 - **CERTH** — Postdoctoral Researcher, 2011.
 
-Dates and titles here follow the available public CV and website material; the current ERCEA role is based on the information supplied directly by Michail.
