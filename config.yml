@@ -49,7 +49,6 @@ European Research Council Executive Agency (ERCEA)"
     - {name: Email, url: mailto:makridism@gmail.com}
     - {name: Google Scholar, url: https://scholar.google.gr/citations?hl=en&user=WwgppIMAAAAJ}
     - {name: LinkedIn, url: https://www.linkedin.com/in/makridis/}
-    - {name: GitHub, url: https://github.com/MichalisMak}
     - {name: ORCID, url: https://orcid.org/0000-0001-7462-4674}
 markup:
   goldmark:
